@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="Budget allocation per phase">
+<rect width="880" height="460" fill="#160B2E"/>
+<text x="70" y="34" fill="#F5F0FF" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1369 · Popular Festival Atelier — budget by phase</text>
+<text x="70" y="54" fill="#B8A6E0" font-family="system-ui,sans-serif" font-size="13">Fictional demo project · 2026-12-17 · budget 4800 · reuse index 62.5% · readiness 85/100</text>
+<g font-family="system-ui,sans-serif">
+<line x1="70" y1="390.0" x2="850" y2="390.0" stroke="#3B2A5E" stroke-width="1"/><text x="60" y="394.0" fill="#B8A6E0" font-size="12" text-anchor="end">0%</text>
+<line x1="70" y1="324.8" x2="850" y2="324.8" stroke="#3B2A5E" stroke-width="1"/><text x="60" y="328.8" fill="#B8A6E0" font-size="12" text-anchor="end">10%</text>
+<line x1="70" y1="259.6" x2="850" y2="259.6" stroke="#3B2A5E" stroke-width="1"/><text x="60" y="263.6" fill="#B8A6E0" font-size="12" text-anchor="end">20%</text>
+<line x1="70" y1="194.4" x2="850" y2="194.4" stroke="#3B2A5E" stroke-width="1"/><text x="60" y="198.4" fill="#B8A6E0" font-size="12" text-anchor="end">30%</text>
+<line x1="70" y1="129.2" x2="850" y2="129.2" stroke="#3B2A5E" stroke-width="1"/><text x="60" y="133.2" fill="#B8A6E0" font-size="12" text-anchor="end">40%</text>
+<line x1="70" y1="64.0" x2="850" y2="64.0" stroke="#3B2A5E" stroke-width="1"/><text x="60" y="68.0" fill="#B8A6E0" font-size="12" text-anchor="end">50%</text>
+<rect x="106.0" y="324.8" width="84.0" height="65.2" rx="9" fill="#A78BFA"/>
+<text x="148.0" y="314.8" fill="#F5F0FF" font-size="14" font-weight="bold" text-anchor="middle">10%</text>
+<text x="148.0" y="414" fill="#EDE9FE" font-size="13" text-anchor="middle">Listen</text>
+<text x="148.0" y="434" fill="#9D8BC7" font-size="11" text-anchor="middle">3d · 480</text>
+<rect x="262.0" y="292.2" width="84.0" height="97.8" rx="9" fill="#F472B6"/>
+<text x="304.0" y="282.2" fill="#F5F0FF" font-size="14" font-weight="bold" text-anchor="middle">15%</text>
+<text x="304.0" y="414" fill="#EDE9FE" font-size="13" text-anchor="middle">Design</text>
+<text x="304.0" y="434" fill="#9D8BC7" font-size="11" text-anchor="middle">4d · 720</text>
+<rect x="418.0" y="96.6" width="84.0" height="293.4" rx="9" fill="#7C3AED"/>
+<text x="460.0" y="86.6" fill="#F5F0FF" font-size="14" font-weight="bold" text-anchor="middle">45%</text>
+<text x="460.0" y="414" fill="#EDE9FE" font-size="13" text-anchor="middle">Make</text>
+<text x="460.0" y="434" fill="#9D8BC7" font-size="11" text-anchor="middle">8d · 2160</text>
+<rect x="574.0" y="324.8" width="84.0" height="65.2" rx="9" fill="#22D3EE"/>
+<text x="616.0" y="314.8" fill="#F5F0FF" font-size="14" font-weight="bold" text-anchor="middle">10%</text>
+<text x="616.0" y="414" fill="#EDE9FE" font-size="13" text-anchor="middle">Rehearse</text>
+<text x="616.0" y="434" fill="#9D8BC7" font-size="11" text-anchor="middle">3d · 480</text>
+<rect x="730.0" y="259.6" width="84.0" height="130.4" rx="9" fill="#FACC15"/>
+<text x="772.0" y="249.6" fill="#F5F0FF" font-size="14" font-weight="bold" text-anchor="middle">20%</text>
+<text x="772.0" y="414" fill="#EDE9FE" font-size="13" text-anchor="middle">Celebrate</text>
+<text x="772.0" y="434" fill="#9D8BC7" font-size="11" text-anchor="middle">3d · 960</text>
+</g>
+<rect x="70" y="434" width="26" height="14" rx="4" fill="#7C3AED"/><rect x="104" y="434" width="26" height="14" rx="4" fill="#F472B6"/><rect x="138" y="434" width="26" height="14" rx="4" fill="#FACC15"/><rect x="172" y="434" width="26" height="14" rx="4" fill="#22D3EE"/><rect x="206" y="434" width="26" height="14" rx="4" fill="#A3E635"/><rect x="240" y="434" width="26" height="14" rx="4" fill="#FFF7ED"/>
+</svg>

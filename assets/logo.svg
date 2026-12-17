@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="ARA 1369 Popular Festival Atelier logo">
+  <rect width="160" height="160" rx="34" fill="#160B2E"/>
+  <rect x="22" y="34" width="26" height="72" rx="8" fill="#7C3AED" transform="rotate(-8 35 70)"/>
+  <rect x="52" y="28" width="26" height="78" rx="8" fill="#F472B6" transform="rotate(-3 65 67)"/>
+  <rect x="82" y="28" width="26" height="78" rx="8" fill="#FACC15" transform="rotate(3 95 67)"/>
+  <rect x="112" y="34" width="26" height="72" rx="8" fill="#22D3EE" transform="rotate(8 125 70)"/>
+  <path d="M18 122 Q80 104 142 122" stroke="#A3E635" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <circle cx="80" cy="128" r="7" fill="#FFF7ED"/>
+</svg>
